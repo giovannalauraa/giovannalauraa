@@ -1,7 +1,7 @@
 ## Progammer 💻
 
-- Computer Technician - IFSP. 
-- Analysis and systems development - IFSP ( studying at the moment ).
+- Technical Degree in Information Technology – IFSP
+- Technology Degree in Systems Analysis and Development – IFSP
 
 
  
