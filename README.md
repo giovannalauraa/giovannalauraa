@@ -1,4 +1,4 @@
-## Progammer 💻
+## Fullstack Developer 💻
 
 - Technical Degree in Information Technology – IFSP
 - Technology Degree in Systems Analysis and Development – IFSP
