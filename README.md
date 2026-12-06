@@ -8,7 +8,12 @@
     <img src="https://readme-typing-svg.demolab.com/?lines=Full-stack%20web%20and%20app%20developer;Experience%20IN%20UI%2FUX%20Design;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" /></a>
 </p>
 
+**`Português:`** 
+- Curso Técnico Integrado em Informática – IFSP
+- Análise e Desenvolvimento de Sistemas – IFSP
 
+
+**`English:`** 
 - Technical Degree in Information Technology – IFSP
 - Technology Degree in Systems Analysis and Development – IFSP
 
