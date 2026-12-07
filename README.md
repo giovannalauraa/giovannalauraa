@@ -22,6 +22,8 @@
   <br>
 </div>
 
+<img align="right" alt="" height="190px" src="icon-me">
+
 ---
 ### 📖 Education:
 **`Português:`** 
