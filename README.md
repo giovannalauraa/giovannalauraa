@@ -14,15 +14,14 @@
     <img src="https://readme-typing-svg.demolab.com/?lines=I%20am%20Giovanna%20Laura%20!;Nice%20to%20meet%20you%20!;Full-stack%20web%20and%20app%20developer;With%20Experience%20in%20UI%2FUX%20Design;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22" /></a>
 </p>
 <div>
+
+<img align="right" alt="" height="230px" src="icon-me.png">
   
   <br>
-  <a href = "mailto:giovannaesilvaa@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/giiovannasilvaa" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <br>
+  <a href="mailto:giovannaesilvaa@gmail.com"><img src="https://img.shields.io/badge/Gmail-FF8DA1?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href="https://www.linkedin.com/in/giiovannasilvaa" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%23FF8DA1?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
   <br>
 </div>
-
-<img align="right" alt="" height="190px" src="icon-me">
 
 ---
 ### 📖 Education:
