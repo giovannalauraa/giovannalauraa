@@ -13,13 +13,14 @@
   <a href = "mailto:giovannaesilvaa@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://www.linkedin.com/in/giiovannasilvaa" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
   <br>
+  <br>
 </div>
 
 **`Português:`** 
 - Curso Técnico Integrado em Informática – IFSP
 - Análise e Desenvolvimento de Sistemas – IFSP
-
-
+  
+  
 **`English:`** 
 - Technical Degree in Information Technology – IFSP
 - Technology Degree in Systems Analysis and Development – IFSP
